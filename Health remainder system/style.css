@@ -1,0 +1,567 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#F5F9FC;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+header{
+    background:#0F4C81;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo h2{
+    color:white;
+    font-size:30px;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#00E5FF;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+#home{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+#home h1{
+    font-size:55px;
+    color:#0F4C81;
+}
+
+#home p{
+    width:70%;
+    margin:20px auto;
+    font-size:20px;
+}
+
+button{
+    padding:15px 35px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#0F4C81;
+    color:white;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    background:#00A8A8;
+    transform:scale(1.05);
+}
+
+/* ==========================
+   SECTIONS
+========================== */
+
+section{
+    padding:80px 10%;
+}
+
+section h2{
+    text-align:center;
+    color:#0F4C81;
+    margin-bottom:40px;
+    font-size:38px;
+}
+
+/* ==========================
+   FEATURES
+========================== */
+
+#features div{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+article{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+article:hover{
+    transform:translateY(-8px);
+}
+
+article h3{
+    color:#0F4C81;
+    margin-bottom:15px;
+}
+
+/* ==========================
+   HOW IT WORKS
+========================== */
+
+ol{
+    width:70%;
+    margin:auto;
+    font-size:20px;
+}
+
+ol li{
+    margin:15px 0;
+}
+
+/* ==========================
+   STATISTICS
+========================== */
+
+#statistics div{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+#statistics h3{
+    color:#00A8A8;
+    font-size:45px;
+}
+
+/* ==========================
+   CONTACT
+========================== */
+
+form{
+    width:60%;
+    margin:auto;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-top:8px;
+}
+
+textarea{
+    resize:none;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background:#0F4C81;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer p{
+    margin-top:10px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+        margin-top:20px;
+    }
+
+    nav ul li{
+        margin:10px 0;
+    }
+
+    #home h1{
+        font-size:38px;
+    }
+
+    #home p{
+        width:100%;
+    }
+
+    form{
+        width:100%;
+    }
+
+    ol{
+        width:100%;
+    }
+}
+
+
+/* ==========================
+   LOGIN PAGE
+========================== */
+
+#login{
+
+    width:400px;
+
+    margin:80px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+#login h2{
+
+    margin-bottom:30px;
+
+    text-align:center;
+
+}
+
+#login input{
+
+    margin-bottom:20px;
+
+}
+
+#login button{
+
+    width:100%;
+
+}
+/* ==========================
+   DASHBOARD
+========================== */
+
+#dashboard{
+
+padding:80px 10%;
+
+text-align:center;
+
+}
+
+.dashboard-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+.card{
+
+background:white;
+
+padding:30px;
+
+border-radius:12px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.card h2{
+
+color:#0F4C81;
+
+margin-bottom:20px;
+
+}
+
+.card h3{
+
+font-size:40px;
+
+color:#00A8A8;
+
+}
+
+/* ==========================
+   ADD PATIENT
+========================== */
+
+#patient{
+
+width:60%;
+
+margin:50px auto;
+
+background:white;
+
+padding:40px;
+
+border-radius:10px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+#patient h1{
+
+text-align:center;
+
+margin-bottom:30px;
+
+color:#0F4C81;
+
+}
+
+#patient input,
+#patient select,
+#patient textarea{
+
+width:100%;
+
+padding:12px;
+
+margin:10px 0 20px;
+
+border:1px solid #ccc;
+
+border-radius:8px;
+
+font-size:16px;
+
+}
+
+#patient button{
+
+width:100%;
+
+}
+
+/* ==========================
+   PATIENT LIST
+========================== */
+
+#patientList{
+
+width:90%;
+
+margin:50px auto;
+
+}
+
+#patientList h1{
+
+text-align:center;
+
+margin-bottom:30px;
+
+color:#0F4C81;
+
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+background:white;
+
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+th{
+
+background:#0F4C81;
+
+color:white;
+
+padding:15px;
+
+}
+
+td{
+
+padding:15px;
+
+text-align:center;
+
+border-bottom:1px solid #ddd;
+
+}
+
+tr:hover{
+
+background:#F5F9FC;
+
+}
+
+/* ==========================
+   ADD MEDICINE
+========================== */
+
+#medicine{
+    width:60%;
+    margin:50px auto;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+#medicine h1{
+    text-align:center;
+    color:#0F4C81;
+    margin-bottom:30px;
+}
+
+#medicine input,
+#medicine select{
+    width:100%;
+    padding:12px;
+    margin:10px 0 20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+#medicine button{
+    width:100%;
+}
+
+/* ==========================
+   REMINDER PAGE
+========================== */
+
+#reminder{
+
+width:90%;
+
+margin:50px auto;
+
+}
+
+#reminder h1{
+
+text-align:center;
+
+color:#0F4C81;
+
+margin-bottom:30px;
+
+}
+
+#reminder table{
+
+width:100%;
+
+border-collapse:collapse;
+
+background:white;
+
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+#reminder th{
+
+background:#0F4C81;
+
+color:white;
+
+padding:15px;
+
+}
+
+#reminder td{
+
+padding:15px;
+
+text-align:center;
+
+border-bottom:1px solid #ddd;
+
+}
+
+#reminder tr:hover{
+
+background:#F5F9FC;
+
+}
